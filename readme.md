@@ -1,12 +1,11 @@
 toml
-[mcp_servers.exchange]
-command = "uv"
+
+[mcp_servers.exchange-owa-v2]
+command = "uvx"
 args = [
-"run",
-"--with", "mcp",
-"--with", "httpx",
-"--with", "httpx-ntlm",
-"/path/to/server.py"
+"--from",
+"git+https://github.com/arduanov/exchange-owa-mcp.git",
+"exchange-owa-v2"
 ]
 
 [mcp_servers.exchange.env]
