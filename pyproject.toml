@@ -1,5 +1,5 @@
 [project]
-name = "exchange-owa-v2""
+name = "exchange-owa-v2"
 version = "0.1.0"
 description = "MCP server for Exchange OWA REST API v2.0 with NTLM authentication"
 requires-python = ">=3.10"
