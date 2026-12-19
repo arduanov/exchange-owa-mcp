@@ -3,9 +3,9 @@ import os
 from pathlib import Path
 import httpx
 from httpx_ntlm import HttpNtlmAuth
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
-mcp = FastMCP("exchange-owa-v2")
+mcp = MCPServer("exchange-owa-v2")
 
 OWA_URL = os.environ["EXCHANGE_OWA_URL"].rstrip("/")  # например, https://company.ru
 USERNAME = os.environ["EXCHANGE_USERNAME"]            # DOMAIN\user
